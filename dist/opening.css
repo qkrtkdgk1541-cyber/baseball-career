@@ -1,0 +1,161 @@
+body[data-screen="boot"] footer, body[data-screen="opening"] footer { display:none; }
+body[data-screen="opening"] { background:#fff; }
+body[data-screen="opening"] .app-shell {
+  width:min(100%,640px);
+  min-height:100dvh;
+  margin:0 auto;
+  border-radius:0;
+  background:#fff;
+  box-shadow:none;
+}
+body[data-screen="opening"] main { padding:0; }
+body[data-screen="opening"] header {
+  height:60px;
+  padding:0 clamp(20px,5vw,36px);
+  border-bottom:1px solid #e1e8f0;
+}
+.opening {
+  min-height:calc(100dvh - 60px);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(14px,4vw,28px);
+  gap:16px;
+}
+.opening-heading h1 {
+  margin:0;
+  font-size:clamp(28px,6vw,40px);
+  line-height:1.05;
+  letter-spacing:-.045em;
+  color:#142b46;
+}
+.opening-heading em { color:#226bc5; font-style:normal; }
+.opening-preview {
+  overflow:hidden;
+  background:white;
+  border-radius:20px;
+}
+.opening-art {
+  display:grid;
+  place-items:center;
+  margin:12px 12px 0;
+  padding:clamp(20px,4dvh,36px) 12px 0;
+}
+.opening-picture {
+  position:relative;
+  width:min(100%,clamp(132px,23dvh,184px));
+  aspect-ratio:1;
+  overflow:hidden;
+}
+/* Match the near-white image matte to the white preview background. */
+.opening-picture img { display:block; width:100%; filter:brightness(1.04); }
+[data-stage="draft"] .opening-picture img { filter:brightness(1.012); }
+.opening-caption {
+  margin:0;
+  padding:7px 12px 20px;
+  color:#263b53;
+  font-size:clamp(14px,3.6vw,17px);
+  font-weight:700;
+  line-height:1.45;
+  text-align:center;
+}
+.opening-controls { padding:0 14px 10px; }
+.opening-steps {
+  --opening-blue:#2f7cee;
+  --opening-progress:0%;
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  list-style:none;
+  margin:6px 0 0;
+  padding:0;
+}
+.opening-steps::before {
+  content:"";
+  position:absolute;
+  inset:13px 10% auto;
+  height:2px;
+  border-radius:2px;
+  background:linear-gradient(to right,var(--opening-blue) var(--opening-progress),#d8e0e8 var(--opening-progress));
+  pointer-events:none;
+}
+.opening-steps button {
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  width:100%;
+  min-height:46px;
+  gap:8px;
+  padding:8px 0 4px;
+  border:0;
+  border-radius:8px;
+  background:none;
+  color:#52687f;
+  font-size:clamp(.68rem,2.7vw,.85rem);
+  white-space:nowrap;
+}
+.opening-steps button::before {
+  content:"";
+  box-sizing:border-box;
+  width:12px;
+  height:12px;
+  border:2px solid #a6b8cb;
+  border-radius:50%;
+  background:#fff;
+}
+.opening-steps button.is-reached::before {
+  border-color:var(--opening-blue);
+  background:var(--opening-blue);
+}
+.opening-steps button[aria-current="step"] {
+  color:#182c46;
+  font-weight:700;
+}
+.opening-steps button[aria-current="step"]::before {
+  transform:scale(1.15);
+  box-shadow:0 0 0 4px #e4efff;
+}
+.opening-steps button:hover { color:#185abb; }
+.opening-steps button:focus-visible { outline:2px solid var(--opening-blue); outline-offset:-2px; }
+#opening-pause,.opening-import {
+  display:block; min-height:38px; background:none; border:0; padding:7px 8px;
+  color:#275a94; font-size:.8rem; text-decoration:underline; cursor:pointer;
+}
+#opening-pause { margin:4px 0 0 auto; }
+.opening-actions .primary { width:100%; min-height:48px; font-size:1rem; }
+.opening-import { width:max-content; margin:3px auto 0; }
+@media (max-height:740px) {
+  .opening { gap:16px; padding-block:17px; }
+}
+
+.site-tools { display:none; }
+body[data-screen="opening"] .site-tools,
+body[data-screen="home"] .site-tools {
+  display:flex;
+  align-items:center;
+  gap:1px;
+  flex-shrink:0;
+}
+body[data-screen="opening"] header > #help,
+body[data-screen="home"] header > #help,
+body[data-screen="home"] .screen-heading [data-settings] { display:none; }
+.site-tools button {
+  display:grid;
+  place-items:center;
+  width:36px;
+  height:38px;
+  padding:0;
+  border:0;
+  border-radius:10px;
+  background:transparent;
+  color:#526b83;
+  font:600 18px/1 system-ui,sans-serif;
+  cursor:pointer;
+}
+.site-tools button:hover { background:#e4edf8; color:#225fa6; }
+.site-tools button:focus-visible { outline:2px solid #3182f6; outline-offset:-2px; }
+@media (max-width:360px) {
+  body[data-screen="opening"] header { padding-inline:12px; }
+  .site-tools button { width:31px; }
+}

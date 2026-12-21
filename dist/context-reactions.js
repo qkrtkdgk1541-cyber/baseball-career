@@ -1,0 +1,5 @@
+(function(root){
+'use strict';const base=root.Community.make;
+function press(s,r){const team=r.choiceId==='challenge',like=[42,83,17,61];return [{name:'더그아웃 브리핑',board:'기자회견',article:true,tone:'기사',text:s.name+'의 새 시즌 각오… '+(team?'“동료와 함께 좋은 야구를 하겠다”':'“더 큰 무대에서 증명하겠다”')},...[(team?'말은 모범답안인데 동료 챙기는 건 보기 좋네':'자신감은 좋네 ㅋㅋ 이제 그 말 성적으로 보여줘야지'),(team?'이 멤버로 한 번 끝까지 가보자. 시즌 빨리 와라':'기대해도 되는 거냐 ㅋㅋ 일단 시즌 시작하면 보자'),(team?'인터뷰는 합격. 경기에서도 같이 웃었으면':'목표 크게 잡은 만큼 부담도 있을 텐데 응원한다')].map((text,i)=>({name:['풀카운트직관','응원석단골','기록은끝까지'][i],board:team?s.team+' 팬 게시판':'야구 팬 게시판',tone:i===0?'반응':'응원',likes:like[i],text}))];}
+root.Community.make=(s,kind,entry)=>{if(kind==='press')return press(s,entry||s.storyResult);const posts=base(s,kind,entry);if(kind==='transfer'&&entry&&!entry.renewal&&!entry.winter){const fans=posts.filter(p=>!p.article);if(fans[0])Object.assign(fans[0],{board:entry.from+' 팬 게시판',text:entry.from+'에서 고생했다. '+entry.to+' 가서도 잘해라. 유니폼 바뀌니까 좀 아쉽네 ㅠㅠ'});if(fans[1])Object.assign(fans[1],{board:entry.to+' 팬 게시판',text:'오피셜 떴다 ㅋㅋ '+entry.to+'에 온 걸 환영한다. 기회 받고 잘해줬으면'});}return posts;};
+})(typeof window!=='undefined'?window:globalThis);

@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 512,
+    "name": "Toledo Mud Hens",
+    "parentOrgId": 116,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 259,
+    "name": "Fresno Grizzlies",
+    "parentOrgId": 115,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 516,
+    "name": "Visalia Rawhide",
+    "parentOrgId": 109,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 260,
+    "name": "Tulsa Drillers",
+    "parentOrgId": 119,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 2310,
+    "name": "Reno Aces",
+    "parentOrgId": 109,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 521,
+    "name": "Myrtle Beach Pelicans",
+    "parentOrgId": 112,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 522,
+    "name": "Reading Fightin Phils",
+    "parentOrgId": 143,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 524,
+    "name": "Stockton Ports",
+    "parentOrgId": 133,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 526,
+    "name": "Rancho Cucamonga Quakes",
+    "parentOrgId": 108,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 529,
+    "name": "Tacoma Rainiers",
+    "parentOrgId": 136,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 531,
+    "name": "Scranton/Wilkes-Barre RailRiders",
+    "parentOrgId": 147,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 533,
+    "name": "Worcester Red Sox",
+    "parentOrgId": 111,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 534,
+    "name": "Rochester Red Wings",
+    "parentOrgId": 120,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 279,
+    "name": "Palm Beach Cardinals",
+    "parentOrgId": 138,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 538,
+    "name": "Hartford Yard Goats",
+    "parentOrgId": 115,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 4124,
+    "name": "Pensacola Blue Wahoos",
+    "parentOrgId": 146,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 540,
+    "name": "Frisco RoughRiders",
+    "parentOrgId": 140,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 541,
+    "name": "Omaha Storm Chasers",
+    "parentOrgId": 118,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 546,
+    "name": "Portland Sea Dogs",
+    "parentOrgId": 111,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 547,
+    "name": "Harrisburg Senators",
+    "parentOrgId": 120,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 548,
+    "name": "Delmarva Shorebirds",
+    "parentOrgId": 110,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 4904,
+    "name": "El Paso Chihuahuas",
+    "parentOrgId": 135,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 552,
+    "name": "Syracuse Mets",
+    "parentOrgId": 121,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 553,
+    "name": "Knoxville Smokies",
+    "parentOrgId": 112,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 556,
+    "name": "Nashville Sounds",
+    "parentOrgId": 158,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 559,
+    "name": "Rocket City Trash Pandas",
+    "parentOrgId": 108,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 561,
+    "name": "Salt Lake Bees",
+    "parentOrgId": 108,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 564,
+    "name": "Jacksonville Jumbo Shrimp",
+    "parentOrgId": 146,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 566,
+    "name": "Clearwater Threshers",
+    "parentOrgId": 143,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 568,
+    "name": "Norfolk Tides",
+    "parentOrgId": 110,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 570,
+    "name": "Lakeland Flying Tigers",
+    "parentOrgId": 116,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 3898,
+    "name": "Wichita Wind Surge",
+    "parentOrgId": 142,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 5434,
+    "name": "Sugar Land Space Cowboys",
+    "parentOrgId": 117,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 3390,
+    "name": "Bradenton Marauders",
+    "parentOrgId": 134,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 574,
+    "name": "Arkansas Travelers",
+    "parentOrgId": 136,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 1350,
+    "name": "Northwest Arkansas Naturals",
+    "parentOrgId": 118,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 587,
+    "name": "Tampa Tarpons",
+    "parentOrgId": 147,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 6482,
+    "name": "Ontario Tower Buzzers",
+    "parentOrgId": 119,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 3410,
+    "name": "Richmond Flying Squirrels",
+    "parentOrgId": 137,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 342,
+    "name": "Albuquerque Isotopes",
+    "parentOrgId": 115,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 102,
+    "name": "Round Rock Express",
+    "parentOrgId": 140,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 103,
+    "name": "Lake Elsinore Storm",
+    "parentOrgId": 135,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 105,
+    "name": "Sacramento River Cats",
+    "parentOrgId": 137,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 106,
+    "name": "Erie SeaWolves",
+    "parentOrgId": 116,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 108,
+    "name": "Los Angeles Angels",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 109,
+    "name": "Arizona Diamondbacks",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 110,
+    "name": "Baltimore Orioles",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 111,
+    "name": "Boston Red Sox",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 112,
+    "name": "Chicago Cubs",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 113,
+    "name": "Cincinnati Reds",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 114,
+    "name": "Cleveland Guardians",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 115,
+    "name": "Colorado Rockies",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 116,
+    "name": "Detroit Tigers",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 117,
+    "name": "Houston Astros",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 118,
+    "name": "Kansas City Royals",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 119,
+    "name": "Los Angeles Dodgers",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 120,
+    "name": "Washington Nationals",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 3705,
+    "name": "Columbia Fireflies",
+    "parentOrgId": 118,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 121,
+    "name": "New York Mets",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 3712,
+    "name": "Fayetteville Woodpeckers",
+    "parentOrgId": 117,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 1410,
+    "name": "Lehigh Valley IronPigs",
+    "parentOrgId": 143,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 133,
+    "name": "Athletics",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 134,
+    "name": "Pittsburgh Pirates",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 135,
+    "name": "San Diego Padres",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 136,
+    "name": "Seattle Mariners",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 137,
+    "name": "San Francisco Giants",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 138,
+    "name": "St. Louis Cardinals",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 139,
+    "name": "Tampa Bay Rays",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 140,
+    "name": "Texas Rangers",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 141,
+    "name": "Toronto Blue Jays",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 142,
+    "name": "Minnesota Twins",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 143,
+    "name": "Philadelphia Phillies",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 400,
+    "name": "Las Vegas Aviators",
+    "parentOrgId": 133,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 144,
+    "name": "Atlanta Braves",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 401,
+    "name": "Inland Empire 66ers",
+    "parentOrgId": 136,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 145,
+    "name": "Chicago White Sox",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 402,
+    "name": "Akron RubberDucks",
+    "parentOrgId": 114,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 146,
+    "name": "Miami Marlins",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 147,
+    "name": "New York Yankees",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 5015,
+    "name": "Biloxi Shuckers",
+    "parentOrgId": 158,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 414,
+    "name": "Salem RidgeYaks",
+    "parentOrgId": 111,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 158,
+    "name": "Milwaukee Brewers",
+    "parentOrgId": null,
+    "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+    }
+  },
+  {
+    "id": 416,
+    "name": "Louisville Bats",
+    "parentOrgId": 113,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 418,
+    "name": "Chesapeake Baysox",
+    "parentOrgId": 110,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 1956,
+    "name": "Somerset Patriots",
+    "parentOrgId": 147,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 421,
+    "name": "Montgomery Biscuits",
+    "parentOrgId": 139,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 422,
+    "name": "Buffalo Bisons",
+    "parentOrgId": 141,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 424,
+    "name": "Dunedin Blue Jays",
+    "parentOrgId": 141,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 1960,
+    "name": "St. Paul Saints",
+    "parentOrgId": 142,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 431,
+    "name": "Gwinnett Stripers",
+    "parentOrgId": 144,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 436,
+    "name": "Fredericksburg Nationals",
+    "parentOrgId": 120,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 6325,
+    "name": "Columbus Clingstones",
+    "parentOrgId": 144,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 440,
+    "name": "Springfield Cardinals",
+    "parentOrgId": 138,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 445,
+    "name": "Columbus Clippers",
+    "parentOrgId": 114,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 448,
+    "name": "Hickory Crawdads",
+    "parentOrgId": 140,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 450,
+    "name": "Daytona Tortugas",
+    "parentOrgId": 113,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 451,
+    "name": "Iowa Cubs",
+    "parentOrgId": 112,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 452,
+    "name": "Altoona Curve",
+    "parentOrgId": 134,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 463,
+    "name": "New Hampshire Fisher Cats",
+    "parentOrgId": 141,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 476,
+    "name": "San Jose Giants",
+    "parentOrgId": 137,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 478,
+    "name": "Augusta GreenJackets",
+    "parentOrgId": 144,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 479,
+    "name": "Jupiter Hammerheads",
+    "parentOrgId": 146,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 481,
+    "name": "Hill City Howlers",
+    "parentOrgId": 114,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 482,
+    "name": "Corpus Christi Hooks",
+    "parentOrgId": 117,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 484,
+    "name": "Indianapolis Indians",
+    "parentOrgId": 134,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 487,
+    "name": "Kannapolis Cannon Ballers",
+    "parentOrgId": 145,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 233,
+    "name": "Charleston RiverDogs",
+    "parentOrgId": 139,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 234,
+    "name": "Durham Bulls",
+    "parentOrgId": 139,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 235,
+    "name": "Memphis Redbirds",
+    "parentOrgId": 138,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 237,
+    "name": "Midland RockHounds",
+    "parentOrgId": 133,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 494,
+    "name": "Charlotte Knights",
+    "parentOrgId": 145,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 238,
+    "name": "Oklahoma City Comets",
+    "parentOrgId": 119,
+    "sport": {
+      "id": 11,
+      "link": "/api/v1/sports/11",
+      "name": "Triple-A"
+    }
+  },
+  {
+    "id": 498,
+    "name": "Chattanooga Lookouts",
+    "parentOrgId": 113,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 247,
+    "name": "Birmingham Barons",
+    "parentOrgId": 145,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 5368,
+    "name": "Amarillo Sod Poodles",
+    "parentOrgId": 109,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 249,
+    "name": "Wilson Warbirds",
+    "parentOrgId": 158,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 505,
+    "name": "Binghamton Rumble Ponies",
+    "parentOrgId": 121,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  },
+  {
+    "id": 507,
+    "name": "St. Lucie Mets",
+    "parentOrgId": 121,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 509,
+    "name": "Fort Myers Mighty Mussels",
+    "parentOrgId": 142,
+    "sport": {
+      "id": 14,
+      "link": "/api/v1/sports/14",
+      "name": "Single-A"
+    }
+  },
+  {
+    "id": 510,
+    "name": "San Antonio Missions",
+    "parentOrgId": 135,
+    "sport": {
+      "id": 12,
+      "link": "/api/v1/sports/12",
+      "name": "Double-A"
+    }
+  }
+]

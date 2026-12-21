@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),G=require('./dist/engine.js');
+const rng=seed=>()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+for(const [pos,type,stats]of [['1루수','slugger',[90,99,90,50,60,70]],['유격수','contact',[99,50,90,60,70,70]],['중견수','speed',[90,40,70,99,80,70]],['투수','velocity',[99,99,80,90,70,70]],['투수','stamina',[80,80,80,99,70,70]],['투수','control',[80,80,99,90,70,70]]]){
+ const s=G.create('테스트',pos,type);s.stats=stats;const r=G.simulateSeason(s,s.focus,rng(2));assert.equal(r.frames.length,144);assert.equal(r.frames.at(-1).game,144);assert.equal(r.scheduledGames,144);assert(s.history[0].g<=144);assert(G.valid(s));assert(G.migrate(JSON.parse(JSON.stringify(s))));
+ const rules=G.milestoneRules(s);const ids=new Set();let prior=G.empty();for(let i=0;i<r.frames.length;i++){const f=r.frames[i];assert.equal(f.game,i+1);for(const a of f.achievements){assert(!ids.has(a.id));ids.add(a.id);assert(prior[a.stat]<a.target);assert(f.record[a.stat]>=a.target);assert(rules.some(([stat,target])=>stat===a.stat&&target===a.target));}prior=f.record;}
+ assert(r.achievements.length>0,type+' should achieve a seeded milestone');assert.equal(r.achievements.length,s.history[0].achievements.length);for(const k of Object.keys(G.empty()))assert.equal(r.frames.at(-1).record[k],s.history[0][k]);
+ if(type==='slugger'){assert(r.achievements.some(a=>a.id==='hr:10'));assert(r.achievements.some(a=>a.id==='hr:20'));assert(!r.achievements.some(a=>a.stat==='h'));}if(type==='contact'){assert(r.achievements.some(a=>a.stat==='h'));assert(!r.achievements.some(a=>a.stat==='hr'));}if(type==='speed')assert(r.achievements.some(a=>a.stat==='sb'));
+}
+const p=G.create('선발','투수','control');p.stats=Array(6).fill(90);const r=G.simulateSeason(p,p.focus,rng(9));assert(r.frames.at(-1).record.g<=29);assert.equal(p.age,17);assert.equal(p.history.length,1);
+const partial=G.create('복원','1루수','slugger');G.advance(partial,'rest',rng(8));const restored=G.migrate(JSON.parse(JSON.stringify(partial)));const rr=G.simulateSeason(restored,[0,1],rng(4));assert.equal(rr.frames.length,132);assert.equal(rr.frames[0].game,13);assert.equal(rr.frames.at(-1).game,144);
+console.log('PASS: 144 actual scheduled games, cumulative records, per-type milestone crossings, no duplicates, 29-start limit, save roundtrip and partial-season continuation.');

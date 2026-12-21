@@ -1,0 +1,17 @@
+/dist/client/
+/dist/server/
+/dist/.openai/
+.env
+*.log
+*.db
+*.sqlite3
+__pycache__/
+*.pyc
+.venv*/
+venv/
+.vs/
+bin/
+obj/
+*.user
+firebase-key.json
+config.ini
